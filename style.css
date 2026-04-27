@@ -74,9 +74,16 @@ h1 {
 }
 
 .list {
+    border:1px solid #ccc;
+    border-radius: 10px;
     list-style-type: none;
     margin-bottom: 15px;
     padding: 0;
+}
+.list:empty{
+    border:none;
+    margin:0;
+
 }
 
 .list li {
